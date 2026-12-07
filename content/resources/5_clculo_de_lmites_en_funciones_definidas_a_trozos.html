@@ -1,0 +1,141 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>5. Cálculo de límites en funciones definidas a trozos | MT2 - Tema 3.2: Límites y continuidad: Definición de límite: finito e infinito </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta http-equiv="content-language" content="es" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<script type="text/javascript" src="exe-jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<link rel="stylesheet" type="text/css" href="geogebra-activity.css" />
+<script type="text/javascript" src="geogebra-activity.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-20"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<div id="header" ><div id="headerContent">MT2 - Tema 3.2: Límites y continuidad: Definición de límite: finito e infinito</div></div>
+<div id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Límites y continuidad: Definición de límite: finito e infinito</a></li>
+   <li><a href="1_introduccin.html" class="no-ch">1. Introducción</a></li>
+   <li><a href="2_concepto_de_lmite_de_una_funcin.html" class="no-ch">2. Concepto de límite de una función</a></li>
+   <li><a href="3_lmites_laterales.html" class="no-ch">3. Límites laterales</a></li>
+   <li><a href="4_lmites_infinitos_y_en_el_infinito.html" class="no-ch">4. Límites infinitos y en el infinito</a></li>
+   <li id="active"><a href="5_clculo_de_lmites_en_funciones_definidas_a_trozos.html" class="active no-ch">5. Cálculo de límites en funciones definidas a trozos</a></li>
+   <li><a href="6_asntotas_de_una_funcin.html" class="no-ch">6. Asíntotas de una función</a></li>
+   <li><a href="resumen.html" class="no-ch">Resumen</a></li>
+</ul>
+</div>
+<div id='topPagination'>
+<div class="pagination noprt">
+<a href="4_lmites_infinitos_y_en_el_infinito.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="6_asntotas_de_una_funcin.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="main-wrapper">
+<div id="main"><a name="main"></a>
+<div id="nodeDecoration"><h1 id="nodeTitle">5. Cálculo de límites en funciones definidas a trozos</h1></div>
+<div class="iDevice_wrapper textIdevice" id="id29">
+<div class="iDevice emphasis0" >
+<div id="ta29_137_2" class="block iDevice_content">
+<div class="exe-text"><p>Partimos de una función con dos ramas, aunque el procedimiento es fácilmente generalizable.</p>
+<p>\(f(x) =<br />\begin{cases}<br />f_1(x) &amp; \text{si } x \le b \\<br />f_2(x) &amp; \text{si } x &gt; b<br />\end{cases}\)</p>
+<p>En primer lugar tenemos que identificar si nos piden el límite en un valor de \(x\)<span> </span>de cambio de rama o no.</p>
+<p>Si no es en el lugar de cambio de definición, el límite dependerá de la función correspondiente al trozo en el que esté \(x\).</p>
+<p>En la expresión anterior, el cambio de rama se produce en<span> \(x=b\).</span></p>
+<p><mjx-container class="MathJax" jax="CHTML" display="true"><mjx-math display="true" class=" MJX-TEX" aria-hidden="true"><mjx-menclose><mjx-box><mjx-munder><mjx-row><mjx-base><mjx-mi class="mjx-n"><mjx-c class="mjx-c6C">\(\boxed{\lim_{x \to b} f(x)}\)</mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c6D"></mjx-c></mjx-mi></mjx-base></mjx-row><mjx-row><mjx-under><mjx-mrow size="s"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n"><mjx-c class="mjx-c2192"></mjx-c></mjx-mo><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D44F TEX-I"></mjx-c></mjx-mi></mjx-mrow></mjx-under></mjx-row></mjx-munder><mjx-mi class="mjx-i" space="2"><mjx-c class="mjx-c1D453 TEX-I"></mjx-c></mjx-mi><mjx-mfenced><mjx-mo class="mjx-n"><mjx-c class="mjx-c28"></mjx-c></mjx-mo><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n"><mjx-c class="mjx-c29"></mjx-c></mjx-mo></mjx-mfenced></mjx-box></mjx-menclose></mjx-math></mjx-container></p>
+<p>En este caso, la función se comporta de manera diferente si nos aproximamos a \(b\)<span> </span>por la izquierda (lo haría con la expresión de<span> \(f_1\))</span>, o por la derecha (lo haría con la expresión de \(f_2\)). El cálculo por tanto se reduce al<span> </span>cálculo de los limites laterales, ya que, como recordarás, estos deben coincidir.</p>
+<p>\(\left.<br />\begin{array}{l}<br />\lim\limits_{x \to b^-} f(x) = \lim\limits_{x \to b^-} f_1(x) = L_i \\<br />\lim\limits_{x \to b^+} f(x) = \lim\limits_{x \to b^+} f_2(x) = L_d<br />\end{array}<br />\right\}<br />\Rightarrow<br />\begin{cases}<br />\text{Si } L_i = L_d \Rightarrow \lim\limits_{x \to b} f(x) = L_i = L_d = L \\<br />\text{Si } L_i \ne L_d \Rightarrow \nexists \lim\limits_{x \to b} f(x)<br />\end{cases}\)</p></div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper GeoGebraIdevice" id="id30">
+<div class="iDevice emphasis0" >
+<div id="ta30_138_2" class="block iDevice_content">
+<div class="auto-geogebra auto-geogebra-nhaeyqcb auto-geogebra-width-1044 auto-geogebra-height-833 language-es auto-geogebra-scale-100 auto-geogebra-evaluation-id-0 auto-geogebra-ideviceid-20251017131333-120"><p><a href="https://www.geogebra.org/m/nhaeyqcb" target="_blank">https://www.geogebra.org/m/nhaeyqcb (Ventana nueva)</a></p><div class="auto-geogebra-author js-hidden">Luis%20Mart%EDnez,https%3A//www.geogebra.org/m/nhaeyqcb,Copia%20de%20Copia%20de%20L%EDmites%20Laterales,1,Autor%EDa</div><div class="auto-geogebra-messages-evaluation">Actividad%20no%20completada,Actividad%20superada.%20Puntuaci%F3n%3A%20%25s,Actividad%20no%20superada.%20Puntuaci%F3n%3A%20%25s,Guardar%20la%20puntuaci%F3n</div></div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper FreeTextIdevice" id="id25">
+<div class="iDevice emphasis0">
+<div id="ta25_85" class="block iDevice_content">
+<p>En los siguientes vídeos puedes ver ejemplos de como hallar límites en funciones definidas a trozos.</p>
+<table border="0" style="border-color: #ffffff; border-width: 0px; border-style: solid;">
+<tbody>
+<tr>
+<td style="border-color: #ffffff; border-style: solid; border-width: 1px;"><iframe width="417" height="313" src="//www.youtube.com/embed/cPzNeOuvVb4" frameborder="0"></iframe>
+<p></p>
+<div style="text-align: center;"><em><span style="font-size: x-small;">Limite de una función a trozos: Ejercicio Resuelt</span></em></div>
+<div style="text-align: center;"><em> <span style="font-size: xx-small;">Vídeo alojado en <a href="http://www.youtube.com/embed/cPzNeOuvVb4" target="_blank">Youtube</a></span></em></div>
+</td>
+<td style="border-color: #ffffff; border-style: solid; border-width: 1px;"><iframe width="415" height="311" src="//www.youtube.com/embed/I_iy8XpHY_w" frameborder="0"></iframe>
+<p></p>
+<div style="text-align: center;"><em><span style="font-size: x-small;">Cómo determinar limites laterales de una función a trozos</span></em></div>
+<div style="text-align: center;"><em> <span style="font-size: xx-small;">Vídeo alojado en <a href="http://www.youtube.com/embed/I_iy8XpHY_w" target="_blank">Youtube</a></span></em></div>
+</td>
+</tr>
+<tr>
+<td style="border-color: #ffffff; border-style: solid; border-width: 1px;"><iframe width="415" height="311" src="//www.youtube.com/embed/9SmtSJTQXdM" frameborder="0"></iframe>
+<p></p>
+<div style="text-align: center;"><em><span style="font-size: x-small;">Limites laterales, limites por la izquierda, limite por la derecha, limites con llaves</span></em></div>
+<div style="text-align: center;"><em> <span style="font-size: xx-small;">Vídeo alojado en <a href="http://www.youtube.com/embed/9SmtSJTQXdM" target="_blank">Youtube</a></span></em></div>
+</td>
+<td style="border-color: #ffffff; border-style: solid; border-width: 1px;"><iframe width="405" height="304" src="//www.youtube.com/embed/9c8MP6vRy-U" frameborder="0"></iframe>
+<p></p>
+<div style="text-align: center;"><em><span style="font-size: x-small;">Limites laterales, limites por la izquierda, limite por la derecha, limites con llaves</span></em></div>
+<div style="text-align: center;"><em> <span style="font-size: xx-small;">Vídeo alojado en <a href="http://www.youtube.com/embed/9c8MP6vRy-U" target="_blank">Youtube</a></span></em></div>
+</td>
+</tr>
+</tbody>
+</table>
+<p></p>
+<p></p>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper ClozeIdevice em_iDevice em_iDevice_question" id="id111">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">AV - Actividad de Espacios en Blanco</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta111_21" class="block instructions iDevice_content">
+<p>Dada la siguiente función definida a trozos.</p>
+<div style="text-align: center;"><img src="exe-latex-math-7-1.gif"   width="184" height="48" alt="Función" title="Función" /></div>
+<p> Halla los siguientes límites.</p>
+<p><span style="font-size: xx-small;"> </span></p>
+</div>
+
+    <div class="activity" id="activity-111_22"><form name="cloze-form-111_22" action="#" class="activity-form cloze-activity-form"><div id="cloze111_22"><input type="hidden" name="clozeFlag111_22.strictMarking" id="clozeFlag111_22.strictMarking" value="false"/>
+<input type="hidden" name="clozeFlag111_22.checkCaps" id="clozeFlag111_22.checkCaps" value="false"/>
+<input type="hidden" name="clozeFlag111_22.instantMarking" id="clozeFlag111_22.instantMarking" value="false"/>
+<p>
+                         <img src="exe-latex-math-3-2.gif"   align="absmiddle"></img> =    <label for="clozeBlank111_22.0" class="sr-av">Rellenar huecos (1):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank111_22.0" style="width:1ch" /><span style="display:none" id="clozeAnswer111_22.0">JXUwMDZj
+</span>                                                                                     <img src="exe-latex-math-6-2.gif"   align="absmiddle"></img> =    <label for="clozeBlank111_22.1" class="sr-av">Rellenar huecos (2):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank111_22.1" style="width:1ch" /><span style="display:none" id="clozeAnswer111_22.1">JXUwMDY5
+</span>  
+</p>
+<p>
+ 
+</p>
+
+<div class="block iDevice_buttons"><p><input class="button" type="submit" name="submit111_22" value="Enviar"  id="submit111_22" />
+<input type="button" name="restart111_22" value="Reiniciar" style="display:none" id="restart111_22" onclick="$exe.cloze.restart('111_22')" />
+ <input type="button" name="111_22showAnswersButton" value="Mostrar las respuestas" style="display:none" id="showAnswersButton111_22" onclick="$exe.cloze.fillInputs('111_22')" />
+<span class="js-hidden js-warning">Habilitar JavaScript</span></p></div><div id="clozeScore111_22"></div></div></form></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id='bottomPagination'>
+<div class="pagination noprt">
+<a href="4_lmites_infinitos_y_en_el_infinito.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="6_asntotas_de_una_funcin.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="adultos-js.js"></script></body></html>

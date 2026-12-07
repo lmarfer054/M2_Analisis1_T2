@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx0oc00l-ayogqqpvm">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<title>5. Cálculo de límites en funciones definidas a trozos | Análisis I</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<meta name="description" content="Curso 2º - Enseñanza Bachillerato
+Nombre asignatura/materia: Matemáticas II">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<script src="../idevices/geogebra-activity/geogebra-activity.js"></script><link rel="stylesheet" href="../idevices/geogebra-activity/geogebra-activity.css">
+<script src="../idevices/complete/complete.js"></script><link rel="stylesheet" href="../idevices/complete/complete.css">
+<script src="../libs/exe_highlighter/exe_highlighter.js"> </script>
+<link rel="stylesheet" href="../libs/exe_highlighter/exe_highlighter.css">
+<script src="../libs/jquery-ui/jquery-ui.min.js"> </script>
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><script src="../theme/z-custom-effects.js"> </script><link rel="stylesheet" href="../theme/colores.css"><link rel="stylesheet" href="../theme/comic.css"><link rel="stylesheet" href="../theme/ejercicio.css"><link rel="stylesheet" href="../theme/libreta.css"><link rel="stylesheet" href="../theme/navegacion.css"><link rel="stylesheet" href="../theme/nota-azul.css"><link rel="stylesheet" href="../theme/retroalimentacion.css"><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/exe_math/tex-mml-svg.js"> </script>
+</head>
+<body class="exe-export exe-web-site">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><a href="#page-mx0oc00l-ayogqqpvm" id="skipNav">Skip to content</a> <nav id="siteNav">
+<ul>
+<li> <a href="../index.html" class="main-node no-ch">Límites y continuidad: Definición de límite: finito e infinito</a>
+</li>
+<li> <a href="../html/1-introduccion.html" class="no-ch">1. Introducción</a>
+</li>
+<li> <a href="../html/2-concepto-de-limite-de-una-funcion.html" class="no-ch">2. Concepto de límite de una función</a>
+</li>
+<li> <a href="../html/3-limites-laterales.html" class="no-ch">3. Límites laterales</a>
+</li>
+<li> <a href="../html/4-limites-infinitos-y-en-el-infinito.html" class="no-ch">4. Límites infinitos y en el infinito</a>
+</li>
+<li class="active"> <a href="../html/5-calculo-de-limites-en-funciones-definidas-a-troz.html" class="active no-ch">5. Cálculo de límites en funciones definidas a trozos</a>
+</li>
+<li> <a href="../html/6-asintotas-de-una-funcion.html" class="no-ch">6. Asíntotas de una función</a>
+</li>
+</ul>
+</nav><main id="page-mx0oc00l-ayogqqpvm" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Análisis I</p>
+<p class="package-subtitle">Límites y continuidad: Definición de límite: finito e infinito</p></div>
+<div class="page-header"><h1 class="page-title">5. Cálculo de límites en funciones definidas a trozos</h1></div>
+</header><div id="page-content-page-mx0oc00l-ayogqqpvm" class="page-content">
+<article id="block-mx0oc00n-ytz80z2wj" class="box">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_udl_eng_aprenderaprender.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Procedimiento</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx0oc00n-30nrpjes0" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-mx0oc00n-30nrpjes0&quot;}">
+<div class="exe-text-template">
+    <p>Partimos de una función con dos ramas, aunque el procedimiento es fácilmente generalizable.</p>
+<p>\[f(x) =<br />\begin{cases}<br />f_1(x) &amp; \text{si } x \le b \\<br />f_2(x) &amp; \text{si } x &gt; b<br />\end{cases}\]</p>
+<p>En primer lugar tenemos que identificar si nos piden el límite en un valor de \(x\)<span> </span>de cambio de rama o no.</p>
+<p>Si no es en el lugar de cambio de definición, el límite dependerá de la función correspondiente al trozo en el que esté \(x\).</p>
+<p>En la expresión anterior, el cambio de rama se produce en<span> \(x=b\).</span></p>
+<p><mjx-container class="MathJax" jax="CHTML" display="true"><mjx-math display="true" class=" MJX-TEX" aria-hidden="true"><mjx-menclose><mjx-box><mjx-munder><mjx-row><mjx-base><mjx-mi class="mjx-n"><mjx-c class="mjx-c6C">\(\lim\limits_{x \to b} f(x)\)</mjx-c><mjx-c class="mjx-c69"></mjx-c><mjx-c class="mjx-c6D"></mjx-c></mjx-mi></mjx-base></mjx-row><mjx-row><mjx-under><mjx-mrow size="s"><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n"><mjx-c class="mjx-c2192"></mjx-c></mjx-mo><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D44F TEX-I"></mjx-c></mjx-mi></mjx-mrow></mjx-under></mjx-row></mjx-munder><mjx-mi class="mjx-i" space="2"><mjx-c class="mjx-c1D453 TEX-I"></mjx-c></mjx-mi><mjx-mfenced><mjx-mo class="mjx-n"><mjx-c class="mjx-c28"></mjx-c></mjx-mo><mjx-mi class="mjx-i"><mjx-c class="mjx-c1D465 TEX-I"></mjx-c></mjx-mi><mjx-mo class="mjx-n"><mjx-c class="mjx-c29"></mjx-c></mjx-mo></mjx-mfenced></mjx-box></mjx-menclose></mjx-math></mjx-container></p>
+<p>En este caso, la función se comporta de manera diferente si nos aproximamos a \(b\)<span> </span>por la izquierda (lo haría con la expresión de<span> \(f_1\))</span>, o por la derecha (lo haría con la expresión de \(f_2\)). El cálculo por tanto se reduce al<span> </span>cálculo de los limites laterales, ya que, como recordarás, estos deben coincidir.</p>
+<p>\[\left.<br />\begin{array}{l}<br />\lim\limits_{x \to b^-} f(x) = \lim\limits_{x \to b^-} f_1(x) = L_i \\<br />\lim\limits_{x \to b^+} f(x) = \lim\limits_{x \to b^+} f_2(x) = L_d<br />\end{array}<br />\right\}<br />\Rightarrow<br />\begin{cases}<br />\text{Si } L_i = L_d \Rightarrow \lim\limits_{x \to b} f(x) = L_i = L_d = L \\<br />\text{Si } L_i \ne L_d \Rightarrow \nexists \lim\limits_{x \to b} f(x)<br />\end{cases}\]</p>
+</div>
+</div>
+</div>
+</article><article id="block-mx0oc00n-xrzgul59q" class="box caja-azul">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/iconogeogebra.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Calculadora gráfica de límites laterales</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-mx0oc00n-ca6zzpwgt" class="idevice_node geogebra-activity" data-idevice-path="../idevices/geogebra-activity/" data-idevice-type="geogebra-activity">
+<div class="auto-geogebra auto-geogebra-nhaeyqcb auto-geogebra-width-1044 auto-geogebra-height-833 language-es showSuggestionButtons0 ShowTitle0 ShowAuthor0 auto-geogebra-scale-100 auto-geogebra-evaluation-id-0 auto-geogebra-ideviceid-idevice-mx0oc00n-ca6zzpwgt auto-geogebra-weight-100"><div class="game-evaluation-ids js-hidden" data-id="idevice-mx0oc00n-ca6zzpwgt" data-evaluationb="false" data-evaluationid="0"></div><p><a href="https://www.geogebra.org/m/nhaeyqcb" target="_blank">https://www.geogebra.org/m/nhaeyqcb (Ventana nueva)</a></p><div class="auto-geogebra-author js-hidden">Luis%20Mart%EDnez,https%3A//www.geogebra.org/m/nhaeyqcb,Copia%20de%20Copia%20de%20L%EDmites%20Laterales,0,Autor%EDa,0,T%EDtulo</div><div class="auto-geogebra-messages-evaluation">Actividad%20no%20completada,Actividad%20superada.%20Puntuaci%F3n%3A%20%25s,Actividad%20no%20superada.%20Puntuaci%F3n%3A%20%25s,Guardar%20la%20puntuaci%F3n,Puntuaci%F3n%20m%EDnima%20necesaria%20para%20aprobar%20esta%20actividad%3A%20%25s</div><div class="auto-geogebra-messages-scorm">La%20puntuaci%F3n%20no%20se%20puede%20guardar%20porque%20esta%20p%E1gina%20no%20forma%20parte%20de%20un%20paquete%20SCORM,Su%20puntuaci%F3n,Puntuaci%F3n,Peso,La%20%FAltima%20puntuaci%F3n%20guardada%20es</div></div>
+</div>
+</div>
+</article><article id="block-mx1uauva-pyvx5sgkr" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795956788421-69zothzth" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795956788421-69zothzth&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Dada la siguiente función definida a trozos:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} x - 2 &amp; \text{si } x &gt; 1 \\ x^2 &amp; \text{si } x \le 1 \end{cases}\]</p>
+<p style="margin-bottom: 0;">Estudia la existencia y calcula, si existe, el límite \(\displaystyle \lim_{x \to 1} f(x)\).</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de los límites laterales en \(x = 1\)</h4>
+<p>Como la expresión de la función cambia precisamente en el punto \(x = 1\), para saber si existe \(\displaystyle \lim_{x \to 1} f(x)\) debemos calcular los <strong>límites laterales</strong> por separado y comprobar si coinciden:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Límite por la izquierda (\(\boldsymbol{x \to 1^-}\))</strong></p>
+<p>Nos acercamos a \(1\) con valores menores que \(1\) (\(x \le 1\)), por lo que utilizamos la rama \(f(x) = x^2\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} x^2 = 1^2 = \boldsymbol{1} \]</p>
+<table style="width: 100%; max-width: 460px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}9\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}99\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}999\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = x^2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}25\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}81\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}9801\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(0{,}9980\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Límite por la derecha (\(\boldsymbol{x \to 1^+}\))</strong></p>
+<p>Nos acercamos a \(1\) con valores mayores que \(1\) (\(x &gt; 1\)), por lo que utilizamos la rama \(f(x) = x - 2\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} (x - 2) = 1 - 2 = \boldsymbol{-1} \]</p>
+<table style="width: 100%; max-width: 460px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}01\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}001\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = x - 2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}9\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(-0{,}99\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0277bd;">\(-0{,}999\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">Interpretación gráfica</h4>
+<p>En la gráfica se aprecia visualmente el salto que da la función al pasar por \(x = 1\): por la izquierda llega al punto cerrado \((1, 1)\) y por la derecha parte del punto abierto \((1, -1)\).</p>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 420 260" style="max-width: 420px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBlueLim" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 160, 150; sx=60, sy=45) --> <g stroke="#eceff1" stroke-width="1"> <line x1="40" y1="16" x2="40" y2="245"></line> <line x1="100" y1="16" x2="100" y2="245"></line> <line x1="220" y1="16" x2="220" y2="245"></line> <line x1="280" y1="16" x2="280" y2="245"></line> <line x1="340" y1="16" x2="340" y2="245"></line> <line x1="24" y1="60" x2="400" y2="60"></line> <line x1="24" y1="105" x2="400" y2="105"></line> <line x1="24" y1="195" x2="400" y2="195"></line> <line x1="24" y1="240" x2="400" y2="240"></line> </g> <!-- Línea guía vertical del salto en x = 1 --> <line x1="220" y1="105" x2="220" y2="195" stroke="#90a4ae" stroke-width="1.3" stroke-dasharray="4,3"></line> <!-- Ejes coordenados --> <line x1="20" y1="150" x2="404" y2="150" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim)"></line> <text x="408" y="154" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="160" y1="248" x2="160" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim)"></line> <text x="166" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="100" y1="147" x2="100" y2="153" stroke="#455a64"></line><text x="100" y="166">−1</text> <line x1="220" y1="147" x2="220" y2="153" stroke="#455a64"></line><text x="230" y="165" font-weight="bold" fill="#37474f">1</text> <line x1="280" y1="147" x2="280" y2="153" stroke="#455a64"></line><text x="280" y="166">2</text> <line x1="340" y1="147" x2="340" y2="153" stroke="#455a64"></line><text x="340" y="166">3</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="157" y1="105" x2="163" y2="105" stroke="#455a64"></line><text x="152" y="108" font-weight="bold" fill="#1565c0">1</text> <line x1="157" y1="60" x2="163" y2="60" stroke="#455a64"></line><text x="152" y="63">2</text> <line x1="157" y1="195" x2="163" y2="195" stroke="#455a64"></line><text x="152" y="198" font-weight="bold" fill="#d84315">−1</text> </g> <!-- Rama izquierda: y = x^2 para x <= 1 (parábola exacta con Bézier cuadrática) --> <path d="M 64,34.8 Q 142,222 220,105" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"></path> <text x="86" y="48" font-size="11.5" font-weight="bold" fill="#1565c0">y = x²</text> <!-- Rama derecha: y = x - 2 para x > 1 --> <line x1="220" y1="195" x2="388" y2="69" stroke="#0277bd" stroke-width="2.6" stroke-linecap="round"></line> <text x="328" y="92" font-size="11.5" font-weight="bold" fill="#0277bd">y = x − 2</text> <!-- Punto cerrado (1, 1) --> <circle cx="220" cy="105" r="4.6" fill="#1565c0"></circle> <text x="230" y="101" font-size="10.5" font-weight="bold" fill="#1565c0">(1, 1)</text> <!-- Punto abierto (1, -1) --> <circle cx="220" cy="195" r="4.6" fill="#ffffff" stroke="#d84315" stroke-width="2.2"></circle> <text x="230" y="206" font-size="10.5" font-weight="bold" fill="#d84315">(1, −1)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión:</strong> Como los límites laterales son distintos (\(\displaystyle \lim_{x \to 1^-} f(x) = 1 \neq -1 = \lim_{x \to 1^+} f(x)\)), <strong>no existe \(\boldsymbol{\displaystyle \lim_{x \to 1} f(x)}\)</strong>.</div>
+</div>
+<p>Puedes ver este ejercicio en vídeo: <a href="https://youtu.be/cPzNeOuvVb4?si=YfvdnPVCThWgbcDn" target="_blank" title="" rel="noopener"><img src="../content/resources/yutube.png" width="50" height="51" alt="" /></a></p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1uj9w5-0eohamb1g" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795957181141-s0e4tuc6s" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795957181141-s0e4tuc6s&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Dada la siguiente función definida a trozos:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} 3 - x^2 &amp; \text{si } x \le 1 \\ x + 1 &amp; \text{si } 1 &lt; x \le 3 \end{cases}\]</p>
+<p style="margin-bottom: 0;">Calcula, estudiando los límites laterales cuando sea necesario: \(\displaystyle \lim_{x \to 2} f(x)\)  y  \(\displaystyle \lim_{x \to 1} f(x)\).</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">1. Cálculo de \(\displaystyle \lim_{x \to 2} f(x)\)</h4>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;">El valor \(x = 2\) se encuentra en el interior del intervalo \((1, 3]\), donde la función está definida únicamente por la segunda rama \(f(x) = x + 1\). Al no haber cambio de rama en \(x = 2\), basta con sustituir directamente:</p>
+<p style="text-align: center; margin-bottom: 0;">\[ \lim_{x \to 2} f(x) = \lim_{x \to 2} (x + 1) = 2 + 1 = \boldsymbol{3} \]</p>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">2. Cálculo de \(\displaystyle \lim_{x \to 1} f(x)\)</h4>
+<p>Como en \(x = 1\) se produce el cambio de rama, debemos calcular los <strong>límites laterales</strong> por separado y comprobar si coinciden:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Límite por la izquierda (\(\boldsymbol{x \to 1^-}\))</strong></p>
+<p>Para valores menores que \(1\) (\(x \le 1\)) utilizamos la primera rama \(f(x) = 3 - x^2\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} (3 - x^2) = 3 - 1^2 = \boldsymbol{2} \]</p>
+<table style="width: 100%; max-width: 460px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}9\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}99\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}999\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = 3 - x^2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}75\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}19\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}0199\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(2{,}0020\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>Límite por la derecha (\(\boldsymbol{x \to 1^+}\))</strong></p>
+<p>Para valores mayores que \(1\) (\(1 &lt; x \le 3\)) utilizamos la segunda rama \(f(x) = x + 1\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} (x + 1) = 1 + 1 = \boldsymbol{2} \]</p>
+<table style="width: 100%; max-width: 460px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}01\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}001\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = x + 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}01\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0277bd;">\(2{,}001\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">Interpretación gráfica</h4>
+<p>En la gráfica se comprueba que ambas ramas se unen exactamente en el punto \((1, 2)\) sin dar ningún salto, y que en \(x = 2\) la recta pasa por \((2, 3)\):</p>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 420 265" style="max-width: 420px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBlueLim2" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 160, 195; sx=60, sy=40) --> <g stroke="#eceff1" stroke-width="1"> <line x1="40" y1="16" x2="40" y2="248"></line> <line x1="100" y1="16" x2="100" y2="248"></line> <line x1="220" y1="16" x2="220" y2="248"></line> <line x1="280" y1="16" x2="280" y2="248"></line> <line x1="340" y1="16" x2="340" y2="248"></line> <line x1="22" y1="35" x2="398" y2="35"></line> <line x1="22" y1="75" x2="398" y2="75"></line> <line x1="22" y1="115" x2="398" y2="115"></line> <line x1="22" y1="155" x2="398" y2="155"></line> <line x1="22" y1="235" x2="398" y2="235"></line> </g> <!-- Líneas guía para (1, 2) y (2, 3) --> <line x1="220" y1="115" x2="220" y2="195" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="160" y1="115" x2="220" y2="115" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="280" y1="75" x2="280" y2="195" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="160" y1="75" x2="280" y2="75" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <!-- Ejes coordenados --> <line x1="18" y1="195" x2="402" y2="195" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim2)"></line> <text x="406" y="199" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="160" y1="254" x2="160" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim2)"></line> <text x="166" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="40" y1="192" x2="40" y2="198" stroke="#455a64"></line><text x="40" y="211">−2</text> <line x1="100" y1="192" x2="100" y2="198" stroke="#455a64"></line><text x="100" y="211">−1</text> <line x1="220" y1="192" x2="220" y2="198" stroke="#455a64"></line><text x="220" y="211" font-weight="bold" fill="#1565c0">1</text> <line x1="280" y1="192" x2="280" y2="198" stroke="#455a64"></line><text x="280" y="211" font-weight="bold" fill="#0277bd">2</text> <line x1="340" y1="192" x2="340" y2="198" stroke="#455a64"></line><text x="340" y="211">3</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="157" y1="155" x2="163" y2="155" stroke="#455a64"></line><text x="152" y="158">1</text> <line x1="157" y1="115" x2="163" y2="115" stroke="#455a64"></line><text x="152" y="118" font-weight="bold" fill="#1565c0">2</text> <line x1="157" y1="75" x2="163" y2="75" stroke="#455a64"></line><text x="152" y="78" font-weight="bold" fill="#0277bd">3</text> <line x1="157" y1="35" x2="163" y2="35" stroke="#455a64"></line><text x="152" y="38">4</text> <line x1="157" y1="235" x2="163" y2="235" stroke="#455a64"></line><text x="152" y="238">−1</text> </g> <!-- Rama 1: y = 3 - x^2 para x <= 1 (parábola exacta con Bézier cuadrática) --> <path d="M 40,235 Q 130,-5 220,115" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"></path> <text x="64" y="96" font-size="11.5" font-weight="bold" fill="#1565c0">y = 3 − x²</text> <!-- Rama 2: y = x + 1 para 1 < x <= 3 --> <line x1="220" y1="115" x2="340" y2="35" stroke="#0277bd" stroke-width="2.6" stroke-linecap="round"></line> <text x="328" y="88" font-size="11.5" font-weight="bold" fill="#0277bd">y = x + 1</text> <!-- Punto de empalme (1, 2) --> <circle cx="220" cy="115" r="4.6" fill="#d84315"></circle> <text x="230" y="128" font-size="10.5" font-weight="bold" fill="#d84315">(1, 2)</text> <!-- Punto (2, 3) --> <circle cx="280" cy="75" r="4.4" fill="#0277bd"></circle> <text x="255" y="64" font-size="10.5" font-weight="bold" fill="#0277bd">(2, 3)</text> <!-- Extremo cerrado (3, 4) --> <circle cx="340" cy="35" r="4.2" fill="#0277bd"></circle> <text x="348" y="38" font-size="10" fill="#0277bd">(3, 4)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión:</strong> \(\boldsymbol{\displaystyle \lim_{x \to 2} f(x) = 3}\)  y  \(\boldsymbol{\displaystyle \lim_{x \to 1} f(x) = 2}\) (ya que ambos límites laterales en \(x = 1\) coinciden).</div>
+</div>
+<p>Puedes ver este ejercicio en vídeo: <a href="https://youtu.be/I_iy8XpHY_w?si=U5D9IAgQOYmxt3ek" target="_blank" title="" rel="noopener"><img src="../content/resources/yutube.png" width="50" height="51" alt="" /></a></p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1uoszs-d9uwbqf5m" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795957439175-g0wx5z4dc" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795957439175-g0wx5z4dc&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Dada la siguiente función definida a trozos:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} 6x - x^2 &amp; \text{si } x &lt; 2 \\ 2x^2 - x - 3 &amp; \text{si } x &gt; 2 \\ 6 &amp; \text{si } x = 2 \end{cases}\]</p>
+<p style="margin-bottom: 0;">Calcula, si existe, el límite \(\displaystyle \lim_{x \to 2} f(x)\).</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de los límites laterales en \(x = 2\)</h4>
+<p>Como la expresión de la función cambia en \(x = 2\), debemos calcular los <strong>límites laterales</strong> por separado y comprobar si coinciden. Recuerda que el valor puntual \(f(2) = 6\) <strong>no influye</strong> en el cálculo del límite, ya que el límite solo depende del comportamiento de la función en los alrededores de \(x = 2\).</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Límite por la izquierda (\(\boldsymbol{x \to 2^-}\))</strong></p>
+<p>Nos acercamos a \(2\) con valores menores que \(2\) (\(x &lt; 2\)), por lo que utilizamos la primera rama \(f(x) = 6x - x^2\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 2^-} f(x) = \lim_{x \to 2^-} (6x - x^2) = 6(2) - 2^2 = 12 - 4 = \boldsymbol{8} \]</p>
+<table style="width: 100%; max-width: 480px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}9\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}99\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}999\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = 6x - x^2\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(6{,}75\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(7{,}79\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(7{,}9799\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(7{,}9980\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Límite por la derecha (\(\boldsymbol{x \to 2^+}\))</strong></p>
+<p>Nos acercamos a \(2\) con valores mayores que \(2\) (\(x &gt; 2\)), por lo que utilizamos la segunda rama \(f(x) = 2x^2 - x - 3\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 2^+} f(x) = \lim_{x \to 2^+} (2x^2 - x - 3) = 2(2^2) - 2 - 3 = 8 - 5 = \boldsymbol{3} \]</p>
+<table style="width: 100%; max-width: 480px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}01\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}001\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = 2x^2 - x - 3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(7\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(3{,}72\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(3{,}0702\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0277bd;">\(3{,}0070\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">Interpretación gráfica</h4>
+<p>En la gráfica se aprecia el salto en \(x = 2\): por la izquierda la función tiende al punto abierto \((2, 8)\), por la derecha parte del punto abierto \((2, 3)\), y exactamente en \(x = 2\) toma el valor aislado \((2, 6)\).</p>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 420 270" style="max-width: 420px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBlueLim3" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 90, 230; sx=80, sy=20) --> <g stroke="#eceff1" stroke-width="1"> <line x1="170" y1="16" x2="170" y2="255"></line> <line x1="250" y1="16" x2="250" y2="255"></line> <line x1="330" y1="16" x2="330" y2="255"></line> <line x1="28" y1="30" x2="396" y2="30"></line> <line x1="28" y1="70" x2="396" y2="70"></line> <line x1="28" y1="110" x2="396" y2="110"></line> <line x1="28" y1="150" x2="396" y2="150"></line> <line x1="28" y1="190" x2="396" y2="190"></line> </g> <!-- Líneas guía en x = 2 --> <line x1="250" y1="70" x2="250" y2="230" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="90" y1="70" x2="250" y2="70" stroke="#90a4ae" stroke-width="1.1" stroke-dasharray="4,3"></line> <line x1="90" y1="170" x2="250" y2="170" stroke="#90a4ae" stroke-width="1.1" stroke-dasharray="4,3"></line> <!-- Ejes coordenados --> <line x1="24" y1="230" x2="400" y2="230" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim3)"></line> <text x="404" y="234" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="90" y1="258" x2="90" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim3)"></line> <text x="96" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="170" y1="227" x2="170" y2="233" stroke="#455a64"></line><text x="170" y="246">1</text> <line x1="250" y1="227" x2="250" y2="233" stroke="#455a64"></line><text x="250" y="246" font-weight="bold" fill="#37474f">2</text> <line x1="330" y1="227" x2="330" y2="233" stroke="#455a64"></line><text x="330" y="246">3</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="87" y1="190" x2="93" y2="190" stroke="#455a64"></line><text x="82" y="193">2</text> <line x1="87" y1="170" x2="93" y2="170" stroke="#455a64"></line><text x="82" y="173" font-weight="bold" fill="#0277bd">3</text> <line x1="87" y1="150" x2="93" y2="150" stroke="#455a64"></line><text x="82" y="153">4</text> <line x1="87" y1="110" x2="93" y2="110" stroke="#455a64"></line><text x="82" y="113" font-weight="bold" fill="#d84315">6</text> <line x1="87" y1="70" x2="93" y2="70" stroke="#455a64"></line><text x="82" y="73" font-weight="bold" fill="#1565c0">8</text> <line x1="87" y1="30" x2="93" y2="30" stroke="#455a64"></line><text x="82" y="33">10</text> </g> <!-- Rama izquierda: y = 6x - x^2 para x < 2 (parábola exacta) --> <path d="M 90,230 Q 170,110 250,70" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"></path> <text x="114" y="122" font-size="11.5" font-weight="bold" fill="#1565c0">y = 6x − x²</text> <!-- Rama derecha: y = 2x^2 - x - 3 para x > 2 (parábola exacta) --> <path d="M 250,170 Q 282,114 314,32.4" fill="none" stroke="#0277bd" stroke-width="2.6" stroke-linecap="round"></path> <text x="312" y="102" font-size="11" font-weight="bold" fill="#0277bd">y = 2x² − x − 3</text> <!-- Punto abierto (2, 8) --> <circle cx="250" cy="70" r="4.6" fill="#ffffff" stroke="#1565c0" stroke-width="2.2"></circle> <text x="239" y="59" font-size="10.5" font-weight="bold" fill="#1565c0" text-anchor="end">(2, 8)</text> <!-- Punto cerrado aislado (2, 6) --> <circle cx="250" cy="110" r="4.8" fill="#d84315"></circle> <text x="240" y="114" font-size="10.5" font-weight="bold" fill="#d84315" text-anchor="end">(2, 6)</text> <!-- Punto abierto (2, 3) --> <circle cx="250" cy="170" r="4.6" fill="#ffffff" stroke="#0277bd" stroke-width="2.2"></circle> <text x="260" y="182" font-size="10.5" font-weight="bold" fill="#0277bd">(2, 3)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión:</strong> Como los límites laterales son distintos (\(\displaystyle \lim_{x \to 2^-} f(x) = 8 \neq 3 = \lim_{x \to 2^+} f(x)\)), <strong>no existe \(\boldsymbol{\displaystyle \lim_{x \to 2} f(x)}\)</strong>.</div>
+</div>
+<p>Puedes ver este ejercicio en vídeo: <a href="https://youtu.be/9SmtSJTQXdM?si=U561gkO_FP3UySmg" target="_blank" title="" rel="noopener"><img src="../content/resources/yutube.png" width="50" height="51" alt="" /></a></p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1utprt-taf9kmru2" class="box caja-azul ejercicio-custom">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_ejercicioresuelto.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Ejercicio</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795957668280-cad9rop76" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1795957668280-cad9rop76&quot;}">
+<div class="exe-text-template">
+    <div class="exe-text-activity"><div style="background-color: #f0f7ff; border-left: 5px solid #1565c0; border-radius: 0 6px 6px 0; padding: 16px 20px; margin: 10px 0; line-height: 1.6; color: #222222;">
+<p style="margin-top: 0;">Dada la siguiente función definida a trozos:</p>
+<p style="text-align: center; margin: 12px 0;">\[f(x) = \begin{cases} x^2 + 3 &amp; \text{si } x \le 1 \\ x + 1 &amp; \text{si } x &gt; 1 \end{cases}\]</p>
+<p style="margin-bottom: 0;">Calcula, si existe, el límite \(\displaystyle \lim_{x \to 1} f(x)\).</p>
+</div><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><div style="line-height: 1.6; color: #333333;">
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 10px; margin-bottom: 12px; font-size: 1.1em;">Cálculo de los límites laterales en \(x = 1\)</h4>
+<p>Como la expresión de la función cambia en \(x = 1\), para saber si existe \(\displaystyle \lim_{x \to 1} f(x)\) debemos calcular los <strong>límites laterales</strong> por separado y comprobar si coinciden:</p>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>1. Límite por la izquierda (\(\boldsymbol{x \to 1^-}\))</strong></p>
+<p>Nos acercamos a \(1\) con valores menores que \(1\) (\(x \le 1\)), por lo que utilizamos la primera rama \(f(x) = x^2 + 3\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 1^-} f(x) = \lim_{x \to 1^-} (x^2 + 3) = 1^2 + 3 = \boldsymbol{4} \]</p>
+<table style="width: 100%; max-width: 480px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}9\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}99\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(0{,}999\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = x^2 + 3\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(3{,}25\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(3{,}81\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(3{,}9801\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #1565c0;">\(3{,}9980\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div style="border-left: 3px solid #42a5f5; background-color: #ffffff; padding: 10px 16px; margin: 12px 0;">
+<p style="margin-top: 0;"><strong>2. Límite por la derecha (\(\boldsymbol{x \to 1^+}\))</strong></p>
+<p>Nos acercamos a \(1\) con valores mayores que \(1\) (\(x &gt; 1\)), por lo que utilizamos la segunda rama \(f(x) = x + 1\):</p>
+<p style="text-align: center;">\[ \lim_{x \to 1^+} f(x) = \lim_{x \to 1^+} (x + 1) = 1 + 1 = \boldsymbol{2} \]</p>
+<table style="width: 100%; max-width: 480px; margin: 10px auto 4px auto; border-collapse: collapse; text-align: center; font-size: 0.92em;">
+<thead>
+<tr style="background-color: #e3f2fd; color: #0d47a1;">
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(x\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}5\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}1\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}01\)</th>
+<th style="border: 1px solid #bbdefb; padding: 6px;">\(1{,}001\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; background-color: #f7fbff;">\(f(x) = x + 1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}5\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}1\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px;">\(2{,}01\)</td>
+<td style="border: 1px solid #bbdefb; padding: 6px; font-weight: bold; color: #0277bd;">\(2{,}001\)</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h4 style="color: #1565c0; border-bottom: 1px solid #bbdefb; padding-bottom: 6px; margin-top: 20px; margin-bottom: 12px; font-size: 1.1em;">Interpretación gráfica</h4>
+<p>En la gráfica se aprecia el salto finito que da la función al pasar por \(x = 1\): por la izquierda llega al punto cerrado \((1, 4)\) y por la derecha parte del punto abierto \((1, 2)\).</p>
+<div style="text-align: center; margin: 16px 0;"><svg viewbox="0 0 420 265" style="max-width: 420px; width: 100%; height: auto; font-family: sans-serif; background: #ffffff; border: 1px solid #e0e0e0; border-radius: 6px;"> <defs> <marker id="arrowBlueLim4" viewbox="0 0 10 10" refx="8" refy="5" markerwidth="5.5" markerheight="5.5" orient="auto-start-reverse"> <path d="M 0 1 L 10 5 L 0 9 z" fill="#455a64"></path> </marker> </defs> <!-- Rejilla suave (origen en 150, 225; sx=60, sy=32) --> <g stroke="#eceff1" stroke-width="1"> <line x1="30" y1="16" x2="30" y2="248"></line> <line x1="90" y1="16" x2="90" y2="248"></line> <line x1="210" y1="16" x2="210" y2="248"></line> <line x1="270" y1="16" x2="270" y2="248"></line> <line x1="330" y1="16" x2="330" y2="248"></line> <line x1="22" y1="33" x2="396" y2="33"></line> <line x1="22" y1="65" x2="396" y2="65"></line> <line x1="22" y1="97" x2="396" y2="97"></line> <line x1="22" y1="129" x2="396" y2="129"></line> <line x1="22" y1="161" x2="396" y2="161"></line> <line x1="22" y1="193" x2="396" y2="193"></line> </g> <!-- Líneas guía en x = 1 --> <line x1="210" y1="97" x2="210" y2="225" stroke="#90a4ae" stroke-width="1.2" stroke-dasharray="4,3"></line> <line x1="150" y1="97" x2="210" y2="97" stroke="#90a4ae" stroke-width="1.1" stroke-dasharray="4,3"></line> <line x1="150" y1="161" x2="210" y2="161" stroke="#90a4ae" stroke-width="1.1" stroke-dasharray="4,3"></line> <!-- Ejes coordenados --> <line x1="18" y1="225" x2="400" y2="225" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim4)"></line> <text x="404" y="229" font-size="12" font-weight="bold" fill="#37474f">X</text> <line x1="150" y1="252" x2="150" y2="14" stroke="#455a64" stroke-width="1.4" marker-end="url(#arrowBlueLim4)"></line> <text x="156" y="20" font-size="12" font-weight="bold" fill="#37474f">Y</text> <!-- Marcas en los ejes --> <g font-size="10" fill="#607d8b" text-anchor="middle"> <line x1="90" y1="222" x2="90" y2="228" stroke="#455a64"></line><text x="90" y="241">−1</text> <line x1="210" y1="222" x2="210" y2="228" stroke="#455a64"></line><text x="210" y="241" font-weight="bold" fill="#37474f">1</text> <line x1="270" y1="222" x2="270" y2="228" stroke="#455a64"></line><text x="270" y="241">2</text> <line x1="330" y1="222" x2="330" y2="228" stroke="#455a64"></line><text x="330" y="241">3</text> </g> <g font-size="10" fill="#607d8b" text-anchor="end"> <line x1="147" y1="193" x2="153" y2="193" stroke="#455a64"></line><text x="142" y="196">1</text> <line x1="147" y1="161" x2="153" y2="161" stroke="#455a64"></line><text x="142" y="164" font-weight="bold" fill="#d84315">2</text> <line x1="147" y1="129" x2="153" y2="129" stroke="#455a64"></line><text x="142" y="132">3</text> <line x1="147" y1="97" x2="153" y2="97" stroke="#455a64"></line><text x="142" y="100" font-weight="bold" fill="#1565c0">4</text> <line x1="147" y1="65" x2="153" y2="65" stroke="#455a64"></line><text x="142" y="68">5</text> </g> <!-- Rama izquierda: y = x^2 + 3 para x <= 1 (parábola exacta con Bézier cuadrática) --> <path d="M 60,57 Q 135,177 210,97" fill="none" stroke="#1565c0" stroke-width="2.6" stroke-linecap="round"></path> <text x="64" y="48" font-size="11.5" font-weight="bold" fill="#1565c0">y = x² + 3</text> <!-- Rama derecha: y = x + 1 para x > 1 --> <line x1="210" y1="161" x2="360" y2="81" stroke="#0277bd" stroke-width="2.6" stroke-linecap="round"></line> <text x="305" y="142" font-size="11.5" font-weight="bold" fill="#0277bd">y = x + 1</text> <!-- Punto cerrado (1, 4) --> <circle cx="210" cy="97" r="4.6" fill="#1565c0"></circle> <text x="220" y="93" font-size="10.5" font-weight="bold" fill="#1565c0">(1, 4)</text> <!-- Punto abierto (1, 2) --> <circle cx="210" cy="161" r="4.6" fill="#ffffff" stroke="#d84315" stroke-width="2.2"></circle> <text x="220" y="174" font-size="10.5" font-weight="bold" fill="#d84315">(1, 2)</text> </svg></div>
+<div style="background-color: #f0f7ff; border: 1px solid #64b5f6; border-radius: 6px; padding: 12px 16px; margin: 16px 0 10px 0; text-align: center; color: #0d47a1;"><strong>Conclusión:</strong> Como los límites laterales son distintos (\(\displaystyle \lim_{x \to 1^-} f(x) = 4 \neq 2 = \lim_{x \to 1^+} f(x)\)), <strong>no existe \(\boldsymbol{\displaystyle \lim_{x \to 1} f(x)}\)</strong>.</div>
+</div>
+<p>Puedes ver este ejercicio en vídeo: <a href="https://youtu.be/9c8MP6vRy-U?si=58QldmAeUbBXPENO" target="_blank" title="" rel="noopener"><img src="../content/resources/yutube.png" width="50" height="51" alt="" /></a></p></div></div>
+</div>
+</div>
+</div>
+</article><article id="block-mx1v2n2r-lziks47n9" class="box caja-morada boton-morado sin-copa">
+<header class="box-head">
+<div class="box-icon exe-icon">
+<img src="../theme/icons/icon_completa.png" alt="" style="display:block;object-fit:contain;">
+</div>
+<h1 class="box-title">Completa</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1795958084691-i24u5fpds" class="idevice_node complete" data-idevice-path="../idevices/complete/" data-idevice-type="complete">
+<div class="completa-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1795958084691-i24u5fpds" data-evaluationb="false" data-evaluationid="0392b8fb-7b4d-4171-b1f3-50f4830b7ad9"></div><div class="completa-feedback-game"></div><div class="completa-instructions"><p>Dada la siguiente función definida a trozos</p>
+<p>\[f(x) = \begin{cases}   \quad 2x &amp; \text{si } x \le 2 \\ (x-3)^2 &amp; \text{si } x &gt; 2 \end{cases}\]</p>
+<p>halla los siguientes límites:</p></div><div class="completa-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%D6%F3%F6%F3%B2%FE%F3%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%B2%F4%E7%FC%F1%FBa%FC%B2%F6%F7%F4%FB%FC%FB%F6%F3%B2%F3%B2%E6%E0%FD%E8%FD%E1%AE%BD%E2%AC%CE%FC%AE%E2%AC%CE%CE%C9%F4%BA%EA%BB%B2%AF%B2%CE%CE%F0%F7%F5%FB%FC%E9%F1%F3%E1%F7%E1%EF2%B22%CE%CE%E3%E7%F3%F6%B2%A0%EA%B2%B4%F3%FF%E2%A9%B2%CE%CE%E6%F7%EA%E6%E9%E1%FB%B2%EF%B2%EA%B2%CE%CE%FE%F7%B2%A0%B2%CE%CE%CE%CE%B2%BA%EA%BF%A1%BB%CC%A0%B2%B4%F3%FF%E2%A9%B2%CE%CE%E6%F7%EA%E6%E9%E1%FB%B2%EF%B2%EA%B2%B4%F5%E6%A9%B2%A0%B2%CE%CE%F7%FC%F6%E9%F1%F3%E1%F7%E1%EF%CE%CE%CF%AE%BD%E2%AC%CE%FC%AE%E2%AC%FA%F3%FE%FE%F3%B2%FE%FD%E1%B2%E1%FB%F5%E7%FB%F7%FC%E6%F7%E1%B2%FE%7F%FF%FB%E6%F7%E1%A8%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%C6%F7%EA%E6%B0%A8%B0%B7%A1%D1%E2%B7%A0%A2%E1%E6%EB%FE%F7%B7%A1%D6%B7%A0%A0%E6%F7%EA%E6%BF%F3%FE%FB%F5%FC%B7%A1%D3%B7%A0%A2%F1%F7%FC%E6%F7%E0%B7%A1%D0%B7%A0%A0%B7%A1%D7%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%F6%FB%E1%E2%FE%F3%EB%E1%E6%EB%FE%F7%B7%A0%A2%B7%A7%D1%FE%FB%FF%CD%B7%A5%D0%EA%B7%A0%A2%B7%A7%D1%E6%FD%B7%A0%A2%A0%B7%A7%D7%BF%B7%A5%D6%B7%A0%A2%F4%B7%A0%AA%EA%B7%A0%AB%B7%A1%D6%B7%A7%D1%B7%A0%AB%B7%A0%A2%D2%D2%A6%D2%D2%B7%A1%D1%BD%E2%B7%A1%D7%B7%A2%D3%B7%A1%D1%E2%B7%A0%A2%E1%E6%EB%FE%F7%B7%A1%D6%B7%A0%A0%E6%F7%EA%E6%BF%F3%FE%FB%F5%FC%B7%A1%D3%B7%A0%A2%F1%F7%FC%E6%F7%E0%B7%A1%D0%B7%A0%A0%B7%A1%D7%B7%D3%A2%B7%A7%D1%B7%A0%AA%B7%A7%D1%F6%FB%E1%E2%FE%F3%EB%E1%E6%EB%FE%F7%B7%A0%A2%B7%A7%D1%FE%FB%FF%CD%B7%A5%D0%EA%B7%A0%A2%B7%A7%D1%E6%FD%B7%A0%A2%A0%B7%A7%D7%B9%B7%A5%D6%B7%A0%A2%F4%B7%A0%AA%EA%B7%A0%AB%B7%A1%D6%B7%A7%D1%B7%A0%AB%B7%A0%A2%D2%D2%A3%D2%D2%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BE%B0%F7%E1%E6%E0%FB%F1%E6%D1%FA%F7%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%C1%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FF%F7%B0%A8%A2%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E5%FD%E0%F6%E1%D7%E0%E0%FD%E0%E1%B0%A8%B0%B0%BE%B0%F3%E6%E6%F7%FF%E2%E1%DC%E7%FF%F0%F7%E0%B0%A8%A3%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D7%E0%E0%FD%E0%B0%A8%A0%A2%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%DE%FB%FF%FB%E6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A2%A1%AB%A0%F0%AA%F4%F0%BF%A5%F0%A6%F6%BF%A6%A3%A5%A3%BF%F0%A3%F4%A1%BF%A7%A2%F4%A6%AA%A1%A2%F0%A5%F3%F6%AB%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%F4%FD%FC%E6%D1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A7%AB%A7%AA%A2%AA%A6%A4%AB%A3%BF%FB%A0%A6%E7%A7%F4%E2%F6%E1%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%C4%FB%F6%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%C1%FD%FE%E7%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C6%E0%EB%B0%A8%B03%C2%E0%E7%F7%F0%F3%B2%FD%E6%E0%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%F6%C1%F1%FD%E0%F7%B0%A8%B0%DA%F3%E1%B2%E6%F7%FC%FB%F6%FD%B2%B7%E1%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%F6%B2%F7%E0%E0%FD%E0%F7%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%C6%FB%FF%F7%B0%A8%B0%D7%FE%B2%E6%FB%F7%FF%E2%FD%B2%FA%F3%B2%F4%FB%FC%F3%FE%FB%E8%F3%F6%FD%BC%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%D7%FC%F6%B0%A8%B0%DA%F3%E1%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%FD%B2%FE%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FF%7F%FC%FB%FF%F3%B2%FC%F7%F1%F7%E1%F3%E0%FB%F3%B2%E2%F3%E0%F3%B2%F3%E2%E0%FD%F0%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%EF%EF</div><div class="completa-text-game js-hidden"><p style="text-align: center;"> \(\displaystyle \lim_{x \to 2^-} f(x)=\) @@4@@</p>
+<p style="text-align: center;"> \(\displaystyle \lim_{x \to 2^+} f(x)=\) @@1@@</p></div><div class="cmpt-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>
+</div>
+</div>
+</article>
+</div></main><div class="nav-buttons">
+<a href="../html/4-limites-infinitos-y-en-el-infinito.html" title="Anterior" class="nav-button nav-button-left"><span>Anterior</span></a>
+<a href="../html/6-asintotas-de-una-funcion.html" title="Siguiente" class="nav-button nav-button-right"><span>Siguiente</span></a>
+</div>
+<footer id="siteFooter" class="siteFooter-empty"><div id="siteFooterContent"></div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

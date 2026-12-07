@@ -1,0 +1,153 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="es" xml:lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<link rel="stylesheet" type="text/css" href="base.css" />
+<link rel="stylesheet" type="text/css" href="content.css" />
+<link rel="stylesheet" type="text/css" href="nav.css" />
+<meta http-equiv="content-type" content="text/html;  charset=utf-8" />
+<title>2. Concepto de límite de una función | MT2 - Tema 3.2: Límites y continuidad: Definición de límite: finito e infinito </title>
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+<meta http-equiv="content-language" content="es" />
+<meta name="author" content="IEDA" />
+<meta name="generator" content="eXeLearning 2.9 - exelearning.net" />
+<script type="text/javascript" src="exe-jquery.js"></script>
+<script type="text/javascript" src="common_i18n.js"></script>
+<script type="text/javascript" src="common.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body class="exe-web-site exe-auto-math" id="exe-node-17"><script type="text/javascript">document.body.className+=" js"</script>
+<div id="content">
+<p id="skipNav"><a href="#main" class="sr-av">Saltar la navegación</a></p>
+<div id="header" ><div id="headerContent">MT2 - Tema 3.2: Límites y continuidad: Definición de límite: finito e infinito</div></div>
+<div id="siteNav">
+<ul>
+   <li><a href="index.html" class="daddy main-node">Límites y continuidad: Definición de límite: finito e infinito</a></li>
+   <li><a href="1_introduccin.html" class="no-ch">1. Introducción</a></li>
+   <li id="active"><a href="2_concepto_de_lmite_de_una_funcin.html" class="active no-ch">2. Concepto de límite de una función</a></li>
+   <li><a href="3_lmites_laterales.html" class="no-ch">3. Límites laterales</a></li>
+   <li><a href="4_lmites_infinitos_y_en_el_infinito.html" class="no-ch">4. Límites infinitos y en el infinito</a></li>
+   <li><a href="5_clculo_de_lmites_en_funciones_definidas_a_trozos.html" class="no-ch">5. Cálculo de límites en funciones definidas a trozos</a></li>
+   <li><a href="6_asntotas_de_una_funcin.html" class="no-ch">6. Asíntotas de una función</a></li>
+   <li><a href="resumen.html" class="no-ch">Resumen</a></li>
+</ul>
+</div>
+<div id='topPagination'>
+<div class="pagination noprt">
+<a href="1_introduccin.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="3_lmites_laterales.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+<div id="main-wrapper">
+<div id="main"><a name="main"></a>
+<div id="nodeDecoration"><h1 id="nodeTitle">2. Concepto de límite de una función</h1></div>
+<div class="iDevice_wrapper FreeTextIdevice" id="id87">
+<div class="iDevice emphasis0">
+<div id="ta87_1" class="block iDevice_content">
+<p>Es innegable que la raza humana evoluciona. Hay aspectos que van cambiando<span style="font-size: 1.05em;"> en cada generación. Uno de l</span><span style="font-size: 1.05em;">os as</span><img sizes="(min-width: 1008px) 760px, 100vw" alt="Evolución del ser humano" loading="lazy" width="338" height="190" class="bbc-139onq" srcset="https://ichef.bbci.co.uk/ace/ws/240/amz/worldservice/live/assets/images/2015/05/14/150514163403_tall_624x351_spl.jpg.webp 240w, https://ichef.bbci.co.uk/ace/ws/320/amz/worldservice/live/assets/images/2015/05/14/150514163403_tall_624x351_spl.jpg.webp 320w, https://ichef.bbci.co.uk/ace/ws/480/amz/worldservice/live/assets/images/2015/05/14/150514163403_tall_624x351_spl.jpg.webp 480w, https://ichef.bbci.co.uk/ace/ws/624/amz/worldservice/live/assets/images/2015/05/14/150514163403_tall_624x351_spl.jpg.webp 624w" src="https://ichef.bbci.co.uk/ace/ws/640/amz/worldservice/live/assets/images/2015/05/14/150514163403_tall_624x351_spl.jpg.webp" style="font-size: 1.05em; float: right;" /><span style="font-size: 1.05em;">pectos</span><span style="font-size: 1.05em;"> de los que se suele hablar a menudo es la estatura. Se dice que cada generación, en media, es más alta que la ge</span><span style="font-size: 1.05em;">neración anterior. Indiscutiblemente hoy día podemos ver a jugadores de baloncesto como Pau Gasol, que sobrepas</span><span style="font-size: 1.05em;">an a</span><span style="font-size: 1.05em;">mpli</span><span style="font-size: 1.05em;">amente los dos metros, con una proliferación que no era corriente hace cincuenta años. Es de suponer que centímetro a centímetro la altura de las personas seguirá aumentando, aunque hay algunos valores límite que no creemos que se puedan alcanzar. Por ejemplo, será difícil ver personas que midan tres metros. </span></p>
+<p></p>
+<p> </p>
+<p><img class="ue-c-article__image" src="https://objetos.estaticos-marca.com/assets/multimedia/imagenes/2018/08/16/15344370056003.jpg" alt="Cuál es el récord actual de los 100 metros lisos" width="361" height="203" style="font-size: 1.05em; float: left;" /></p>
+<p></p>
+<p>En otras situaciones pasa lo<span style="font-size: 1.05em;"> mismo. El récord en la carrera de los 100 metros lo tiene actualmente el corredor jamaicano Usain Bolt. Ese récord suele </span><span style="font-size: 1.05em;">baja</span><span style="font-size: 1.05em;">r de vez en cuando , estando el récord olímpico actual en 9,69 segundos. Es evidente que debe haber una cantidad límite, de la que no bajará esa velocidad, pues no podremos ver a nadie corriendo los 100 metros en 2 segundos, por poner un ejemplo.</span></p>
+<p></p>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper activityIdevice em_iDevice em_iDevice_activity" id="id88">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Importante</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta88_23_2" class="block iDevice_content">
+<p>Supongamos que tenemos una función f(x) y dos valores a y L. La idea intuitiva nos dice que el límite de la función f(x) es L cuando la variable x tiende al valor a si, a medida  que vamos dándole a x valores más cercanos al valor a, la función va tomando valores más cercanos al valor L.</p>
+<p></p>
+<p> <img src="img1.png" width="332" height="242" alt="" /><img src="lim1.gif" alt="" width="445" height="250" /></p>
+<p></p>
+<p>La forma de expresarlo es <img src="exe-latex-math-5.gif"   align="absmiddle" /></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper textIdevice" id="id26">
+<div class="iDevice emphasis0" >
+<div id="ta26_134_2" class="block iDevice_content">
+<div class="exe-text"><p>Para un mayor rigor matemático se utiliza la<span> </span><b>definición épsilon-delta</b><span> </span>de límite, que es más estricta y convierte al límite en una gran herramienta del<span> </span>análisis real. Su definición es la siguiente:</p>
+<blockquote class="flexquote">
+<div class="flex">
+<div class="quote">"El límite de<span> </span><i>f(x)</i><span> </span>cuando<span> </span><i>x</i><span> </span>tiende a<span> </span><i>c</i><span> </span>es igual a<span> </span><i>L</i><span> </span>si y sólo si<span> </span>para todo<span> </span>número real<span> </span><i>ε</i><span> </span>mayor que cero existe un número real<span> </span><i>δ</i><span> </span>mayor que cero tal que si la distancia entre<span> </span><i>x</i><span> </span>y<span> </span><i>c</i><span> </span>es menor que<span> </span><i>δ</i>, entonces la distancia entre la<span> </span>imagen<span> </span>de<span> </span><i>x</i><span> </span>y<span> </span><i>L</i><span> </span>es menor que<span> </span><i>ε</i><span> </span>unidades".</div>
+</div>
+</blockquote>
+<dl>
+<dd><span class="mwe-math-element mwe-math-element-inline"><img crossorigin="anonymous" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/L%C3%ADmite_01.svg/1280px-L%C3%ADmite_01.svg.png" class="mw-mmv-final-image svg" alt="undefined" width="469" height="469" style="display: block; margin-left: auto; margin-right: auto;" /></span></dd>
+<dd><span class="mwe-math-element mwe-math-element-inline"></span></dd>
+</dl></div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper textIdevice em_iDevice em_iDevice_yoneco" id="id27">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header" style="background-image:url(icon-yoneco.png)"><span class="iDeviceTitle">&nbsp;</span></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta27_135_2" class="block iDevice_content">
+<div class="exe-text"><p><span>Los matemáticos suelen disfrutar escribiendo ideas sin usar ninguna palabra. Aquí está la definición sin palabras del límite</span></p>
+<p>\( \lim\limits_{x\rightarrow c} f(x) = L \iff \forall \, \epsilon &gt; 0, \exists \, \delta &gt; 0 \; s.t. \;0&lt;|x - c| &lt; \delta \longrightarrow |f(x) - L| &lt; \epsilon \)</p></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper ClozeIdevice em_iDevice em_iDevice_question" id="id92">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">AV - Actividad de Espacios en Blanco</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta92_21" class="block instructions iDevice_content">
+Calcula el valor del siguiente límite.
+
+</div>
+
+    <div class="activity" id="activity-92_22"><form name="cloze-form-92_22" action="#" class="activity-form cloze-activity-form"><div id="cloze92_22"><input type="hidden" name="clozeFlag92_22.strictMarking" id="clozeFlag92_22.strictMarking" value="false"/>
+<input type="hidden" name="clozeFlag92_22.checkCaps" id="clozeFlag92_22.checkCaps" value="false"/>
+<input type="hidden" name="clozeFlag92_22.instantMarking" id="clozeFlag92_22.instantMarking" value="false"/>
+<p>
+<img src="exe-latex-math-2-1.gif"   align="absmiddle"></img> =  <label for="clozeBlank92_22.0" class="sr-av">Rellenar huecos (1):</label><input class="autocomplete-off" type="text" value="" id="clozeBlank92_22.0" style="width:1ch" /><span style="display:none" id="clozeAnswer92_22.0">JXUwMDZh
+</span> .
+</p>
+<p>
+ 
+</p>
+<div class="block iDevice_buttons"><p><input class="button" type="submit" name="submit92_22" value="Enviar"  id="submit92_22" />
+<input type="button" name="restart92_22" value="Reiniciar" style="display:none" id="restart92_22" onclick="$exe.cloze.restart('92_22')" />
+ <input type="button" name="92_22showAnswersButton" value="Mostrar las respuestas" style="display:none" id="showAnswersButton92_22" onclick="$exe.cloze.fillInputs('92_22')" />
+<span class="js-hidden js-warning">Habilitar JavaScript</span></p></div><div id="clozeScore92_22"></div></div></form></div>
+    <div id="ta92_23" class="feedback js-feedback iDevice_content" style="display:none">
+
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="iDevice_wrapper activityIdevice em_iDevice em_iDevice_activity" id="id93">
+<div class="iDevice emphasis1" >
+<div class="iDevice_header"><h2 class="iDeviceTitle">Importante</h2></div>
+<div class="iDevice_inner">
+<div class="iDevice_content_wrapper">
+<div id="ta93_22_2" class="block iDevice_content">
+En general, a la hora de calcular el límite de una función en un punto, es suficiente con sustituir el valor en la función. Si obtenemos un valor real, ése es el límite de la función. Si obtenemos algún valor indeterminado o infinito entonces hay que trabajar de distinta manera. En el tema siguiente veremos el cálculo de límites de una manera más rigurosa.
+
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id='bottomPagination'>
+<div class="pagination noprt">
+<a href="1_introduccin.html" class="prev"><span><span>&laquo; </span>Anterior</span></a> <span class="sep">| </span><a href="3_lmites_laterales.html" class="next"><span>Siguiente<span> &raquo;</span></span></a>
+</div>
+</div>
+</div>
+<p id="made-with-eXe"><a href="https://exelearning.net/" target="_blank" rel="noopener"><span>Creado con eXeLearning<span> (Ventana nueva)</span></span></a></p><script type="text/javascript" src="adultos-js.js"></script></body></html>
